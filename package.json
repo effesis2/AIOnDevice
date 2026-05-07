@@ -1,0 +1,51 @@
+{
+  "name": "AIChat",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "lint": "eslint .",
+    "start": "react-native start",
+    "metro": "react-native start",
+    "dev": "react-native run-android & react-native start",
+    "build": "cd android && ./gradlew assembleRelease",
+    "apk": "cd android && ./gradlew assembleRelease",
+    "aab": "cd android && ./gradlew bundleRelease",
+    "clean": "cd android && ./gradlew clean",
+    "test": "jest",
+    "restart": "adb kill-server; adb start-server; adb devices"
+  },
+  "dependencies": {
+    "@dr.pogodin/react-native-fs": "^2.38.2",
+    "@react-native-ai/llama": "^0.12.0",
+    "ai": "^6.0.168",
+    "llama.rn": "^0.12.0-rc.9",
+    "react": "19.2.3",
+    "react-native": "0.85.1",
+    "react-native-blob-util": "^0.24.7",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-vector-icons": "^10.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "20.1.0",
+    "@react-native-community/cli-platform-android": "20.1.0",
+    "@react-native-community/cli-platform-ios": "20.1.0",
+    "@react-native/babel-preset": "0.85.1",
+    "@react-native/eslint-config": "0.85.1",
+    "@react-native/metro-config": "0.85.1",
+    "@react-native/typescript-config": "0.85.1",
+    "@types/react": "^19.2.0",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "eslint": "^8.19.0",
+    "jest": "^29.6.3",
+    "prettier": "2.8.8",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">= 22.11.0"
+  }
+}
